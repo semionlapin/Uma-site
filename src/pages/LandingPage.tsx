@@ -22,12 +22,15 @@ import {
   Button,
   Tab,
   Accordion,
-  UspCard,
   AutoAdvancingFeatureList,
   FeatureContainer,
   Logo,
 } from '@/components/ui';
-import { HeroMarquee } from '@/components/landing/HeroMarquee';
+import {
+  HeroMarquee,
+  AndMoreSection,
+  AudienceCardStack,
+} from '@/components/landing';
 import * as Graphics from '@/components/landing/graphics';
 import { defaultContent, isLocale, supportedLocales } from '@/data/landing';
 import type {
@@ -238,29 +241,15 @@ export const LandingPage: React.FC<LandingPageProps> = ({
 
           </div>
 
-          {/* Subheading: "А ещё..." */}
-          <div className="flex flex-col items-center gap-2 pt-4">
-            <h3 className="text-h3 text-text-neutral text-center">
-              {content.keyFeatures.moreTitle}
-            </h3>
-          </div>
-
-          {/* 3-Column USP Benefits Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
-            {content.keyFeatures.uspCards.map((card, idx) => {
-              const Icon = uspIcons[card.iconKey];
-              return (
-                <UspCard
-                  key={idx}
-                  title={card.title}
-                  description={card.description}
-                  icon={Icon}
-                  tileVariant="brand"
-                  className="w-full"
-                />
-              );
-            })}
-          </div>
+          {/* Subheading: "А ещё..." + 3-Column USP Benefits Grid (scroll-triggered typewriter + staggered cards) */}
+          <AndMoreSection
+            title={content.keyFeatures.moreTitle}
+            cards={content.keyFeatures.uspCards.map((card) => ({
+              title: card.title,
+              description: card.description,
+              icon: uspIcons[card.iconKey],
+            }))}
+          />
         </div>
       </section>
 
@@ -281,56 +270,58 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             </span>
           </div>
 
-          {/* Teacher Card: Lime Canvas */}
-          <FeatureContainer
-            variant="brand"
-            title={content.audience.teachers.title}
-            description={content.audience.teachers.description}
-            pills={content.audience.teachers.pills.map((pill) => ({
-              icon: audiencePillIcons[pill.iconKey],
-              title: pill.title,
-              description: pill.description,
-              tileVariant: 'brand',
-            }))}
-            image={{
-              src: content.audience.teachers.imageSrc,
-              alt: content.audience.teachers.imageAlt,
-            }}
-          />
+          <AudienceCardStack>
+            {/* Teacher Card: Lime Canvas */}
+            <FeatureContainer
+              variant="brand"
+              title={content.audience.teachers.title}
+              description={content.audience.teachers.description}
+              pills={content.audience.teachers.pills.map((pill) => ({
+                icon: audiencePillIcons[pill.iconKey],
+                title: pill.title,
+                description: pill.description,
+                tileVariant: 'brand',
+              }))}
+              image={{
+                src: content.audience.teachers.imageSrc,
+                alt: content.audience.teachers.imageAlt,
+              }}
+            />
 
-          {/* Student Card: Soft Violet Canvas */}
-          <FeatureContainer
-            variant="accent1"
-            title={content.audience.students.title}
-            description={content.audience.students.description}
-            pills={content.audience.students.pills.map((pill) => ({
-              icon: audiencePillIcons[pill.iconKey],
-              title: pill.title,
-              description: pill.description,
-              tileVariant: 'brand',
-            }))}
-            image={{
-              src: content.audience.students.imageSrc,
-              alt: content.audience.students.imageAlt,
-            }}
-          />
+            {/* Student Card: Soft Violet Canvas */}
+            <FeatureContainer
+              variant="accent1"
+              title={content.audience.students.title}
+              description={content.audience.students.description}
+              pills={content.audience.students.pills.map((pill) => ({
+                icon: audiencePillIcons[pill.iconKey],
+                title: pill.title,
+                description: pill.description,
+                tileVariant: 'brand',
+              }))}
+              image={{
+                src: content.audience.students.imageSrc,
+                alt: content.audience.students.imageAlt,
+              }}
+            />
 
-          {/* Family Card: Neutral Tertiary Canvas */}
-          <FeatureContainer
-            variant="neutralTertiary"
-            title={content.audience.families.title}
-            description={content.audience.families.description}
-            pills={content.audience.families.pills.map((pill) => ({
-              icon: audiencePillIcons[pill.iconKey],
-              title: pill.title,
-              description: pill.description,
-              tileVariant: 'brand',
-            }))}
-            image={{
-              src: content.audience.families.imageSrc,
-              alt: content.audience.families.imageAlt,
-            }}
-          />
+            {/* Family Card: Neutral Tertiary Canvas */}
+            <FeatureContainer
+              variant="neutralTertiary"
+              title={content.audience.families.title}
+              description={content.audience.families.description}
+              pills={content.audience.families.pills.map((pill) => ({
+                icon: audiencePillIcons[pill.iconKey],
+                title: pill.title,
+                description: pill.description,
+                tileVariant: 'brand',
+              }))}
+              image={{
+                src: content.audience.families.imageSrc,
+                alt: content.audience.families.imageAlt,
+              }}
+            />
+          </AudienceCardStack>
         </div>
       </section>
 
