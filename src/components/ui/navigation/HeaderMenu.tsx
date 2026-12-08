@@ -385,7 +385,7 @@ export const HeaderMenu = React.forwardRef<HTMLElement, HeaderMenuProps>(
                 <span className="text-xs font-semibold text-text-neutral-secondary uppercase tracking-wider">
                   Язык / Language
                 </span>
-                <div className="flex items-center gap-1.5">
+                <div className="flex flex-wrap items-center justify-end gap-1.5">
                   {languages.map((lang) => (
                     <button
                       key={lang}

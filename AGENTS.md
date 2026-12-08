@@ -49,3 +49,4 @@
 2. **Hero Marquee Integrity**: DO NOT touch or alter the WebGL/shader/canvas logic in [`src/components/landing/HeroMarquee.tsx`](file:///Users/semionlapin/Documents/Umaigra/UmaSite_2026/src/components/landing/HeroMarquee.tsx).
 3. **Transparent AutoAdvancingFeatureList**: Maintain clean container transparency with no outer card wrappers, borders, or container shadows.
 4. **Container Alignment**: Maintain `w-full max-w-page mx-auto px-4 sm:px-6 lg:px-12` across all landing page sections for consistent vertical alignment with Header and Footer boundaries.
+5. **Tone of Voice**: Follow [`TONE_OF_VOICE.md`](file:///Users/semionlapin/Documents/Umaigra/UmaSite_2026/TONE_OF_VOICE.md) for all copywriting, UI microcopy, and multilingual dictionaries (clear, teacher-friendly copy, light on technical jargon, minimal em dashes).

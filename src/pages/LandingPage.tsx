@@ -26,9 +26,10 @@ import {
 } from '@/components/ui';
 import { HeroMarquee } from '@/components/landing/HeroMarquee';
 import * as Graphics from '@/components/landing/graphics';
-import { defaultContent } from '@/data/landing';
+import { defaultContent, isLocale, supportedLocales } from '@/data/landing';
 import type {
   LandingContent,
+  Locale,
   FeatureTabIconKey,
   UspCardIconKey,
   AudiencePillIconKey,
@@ -36,6 +37,7 @@ import type {
 
 interface LandingPageProps {
   content?: LandingContent;
+  onLocaleChange?: (locale: Locale) => void;
 }
 
 const graphicsMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -86,9 +88,11 @@ const audiencePillIcons: Record<
 
 export const LandingPage: React.FC<LandingPageProps> = ({
   content = defaultContent,
+  onLocaleChange,
 }) => {
   const [activeKeyFeatureTab, setActiveKeyFeatureTab] = useState<number>(1);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
+  const availableLanguages = supportedLocales.map((code) => code.toUpperCase());
 
   const activeTab =
     content.keyFeatures.tabs.find((tab) => tab.id === activeKeyFeatureTab) ||
@@ -102,6 +106,13 @@ export const LandingPage: React.FC<LandingPageProps> = ({
         items={content.header.navItems}
         ctaLabel={content.header.ctaLabel}
         currentLang={content.header.currentLang}
+        languages={availableLanguages}
+        onLangSelect={(lang) => {
+          const normalized = lang.toLowerCase();
+          if (isLocale(normalized)) {
+            onLocaleChange?.(normalized);
+          }
+        }}
         className="sticky top-0 z-50 backdrop-blur-md bg-surface-base/80"
       />
 
