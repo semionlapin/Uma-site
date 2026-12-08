@@ -35,7 +35,7 @@ export const tgContent: LandingContent = {
             description:
               'Бозиҳоро аз рӯи фанҳои мактабӣ, синфҳо ва мавзӯъҳо пайдо кунед.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const tgContent: LandingContent = {
             description:
               'Пеш аз дарс барои санҷидани механика ва мазмун пешнамоиши фавриро оғоз кунед.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const tgContent: LandingContent = {
             description:
               'Барои фавран пайваст шудани хонандагон пайванди мустақим ё рамзи PIN-ро мубодила кунед.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const tgContent: LandingContent = {
             description:
               'Бо чанд клик саволҳо, интихобҳои ҷавоб, расмҳо ва ишораҳоро илова кунед ё аз маҷмӯаҳои тайёр интихоб намоед.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const tgContent: LandingContent = {
             description:
               'Хонандагон бидуни бақайдгирии мураккаб тавассути телефон ё ноутбук бо рамзи оддии PIN фавран ҳамроҳ мешаванд.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const tgContent: LandingContent = {
       {
         title: 'Мусобиқаҳои зинда ва таҳлил',
         description: 'Мусобиқаҳои ҷолибро мустақиман дар синф ё онлайн баргузор кунед!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Абзорҳои тахтаи интерактивӣ',
@@ -271,10 +271,10 @@ export const tgContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Сиёсати махфият', href: '#privacy' },
-      { label: 'Шартҳои истифода', href: '#terms' },
       { label: 'Нақшаҳои нархгузорӣ', href: '#pricing' },
       { label: 'Кӯмак ва дастгирӣ', href: '#help' },
+      { label: 'Сиёсати махфият', href: '#privacy' },
+      { label: 'Шартҳои истифода', href: '#terms' },
     ],
   },
 };

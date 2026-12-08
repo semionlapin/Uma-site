@@ -35,7 +35,7 @@ export const itContent: LandingContent = {
             description:
               'Sfoglia i giochi per materia scolastica, grado scolastico e argomento.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const itContent: LandingContent = {
             description:
               'Avvia un’anteprima istantanea per verificare meccaniche e contenuti prima della lezione.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const itContent: LandingContent = {
             description:
               'Condividi un link diretto o un codice PIN per far partecipare subito gli studenti.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const itContent: LandingContent = {
             description:
               'Inserisci domande, risposte, illustrazioni e suggerimenti in pochi clic o scegli da set già pronti.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const itContent: LandingContent = {
             description:
               'Gli studenti si uniscono subito da telefono o laptop con un semplice codice PIN, senza registrazioni complesse.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const itContent: LandingContent = {
       {
         title: 'Tornei dal vivo e analisi',
         description: 'Organizza sfide coinvolgenti direttamente in classe o online!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Strumenti per LIM',
@@ -271,10 +271,10 @@ export const itContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Informativa sulla privacy', href: '#privacy' },
-      { label: 'Termini di servizio', href: '#terms' },
       { label: 'Piani e prezzi', href: '#pricing' },
       { label: 'Aiuto e supporto', href: '#help' },
+      { label: 'Informativa sulla privacy', href: '#privacy' },
+      { label: 'Termini di servizio', href: '#terms' },
     ],
   },
 };

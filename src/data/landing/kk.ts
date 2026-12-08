@@ -35,7 +35,7 @@ export const kkContent: LandingContent = {
             description:
               'Мектеп пәндері, сынып деңгейлері және тақырыптар бойынша ойындарды таңдаңыз.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const kkContent: LandingContent = {
             description:
               'Сабақ алдында механикасы мен мазмұнын тексеру үшін лезде алдын ала қарауды іске қосыңыз.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const kkContent: LandingContent = {
             description:
               'Оқушылар бірден қосылуы үшін тікелей сілтеме немесе PIN-кодпен бөлісіңіз.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const kkContent: LandingContent = {
             description:
               'Бірнеше рет басу арқылы сұрақтар, жауап нұсқалары, суреттер мен кеңестер қосыңыз немесе дайын жинақтардан таңдаңыз.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const kkContent: LandingContent = {
             description:
               'Оқушылар күрделі тіркелусіз-ақ телефон немесе ноутбук арқылы қарапайым PIN-кодпен лезде қосылады.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const kkContent: LandingContent = {
       {
         title: 'Тікелей турнирлер мен аналитика',
         description: 'Сыныпта немесе онлайн форматта қызықты жарыстар өткізіңіз!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Интерактивті тақта құралдары',
@@ -271,10 +271,10 @@ export const kkContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Құпиялылық саясаты', href: '#privacy' },
-      { label: 'Пайдалану шарттары', href: '#terms' },
       { label: 'Тарифтік жоспарлар', href: '#pricing' },
       { label: 'Көмек және қолдау', href: '#help' },
+      { label: 'Құпиялылық саясаты', href: '#privacy' },
+      { label: 'Пайдалану шарттары', href: '#terms' },
     ],
   },
 };

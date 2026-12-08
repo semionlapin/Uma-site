@@ -8,7 +8,7 @@ import {
   PencilRuler,
   Star,
   Wand2,
-  Activity,
+  AudioLines,
   Presentation,
   Smile,
   Compass,
@@ -72,7 +72,7 @@ const uspIcons: Record<
   UspCardIconKey,
   React.ComponentType<{ className?: string }>
 > = {
-  activity: Activity,
+  audioLines: AudioLines,
   presentation: Presentation,
   smile: Smile,
 };

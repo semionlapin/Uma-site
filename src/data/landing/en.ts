@@ -35,7 +35,7 @@ export const enContent: LandingContent = {
             description:
               'Browse games by school subjects, grade levels, and topics.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const enContent: LandingContent = {
             description:
               'Launch instant previews to inspect mechanics and content before class.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const enContent: LandingContent = {
             description:
               'Share a direct link or PIN code for students to join immediately.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const enContent: LandingContent = {
             description:
               'Add questions, answer choices, illustrations, and hints in a few clicks or select from pre-made sets.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const enContent: LandingContent = {
             description:
               'Students join instantly from phones or laptops using a simple PIN code without complicated signups.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const enContent: LandingContent = {
       {
         title: 'Live Tournaments & Analytics',
         description: 'Host thrilling competitions directly in class or online!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Smartboard Tools',
@@ -271,10 +271,10 @@ export const enContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Privacy Policy', href: '#privacy' },
-      { label: 'Terms of Service', href: '#terms' },
       { label: 'Pricing Plans', href: '#pricing' },
       { label: 'Help & Support', href: '#help' },
+      { label: 'Privacy Policy', href: '#privacy' },
+      { label: 'Terms of Service', href: '#terms' },
     ],
   },
 };

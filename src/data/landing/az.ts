@@ -35,7 +35,7 @@ export const azContent: LandingContent = {
             description:
               'Məktəb fənləri, sinif səviyyələri və mövzular üzrə oyunlara baxın.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const azContent: LandingContent = {
             description:
               'Dərsdən əvvəl mexanika və məzmunu yoxlamaq üçün ani baxışı işə salın.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const azContent: LandingContent = {
             description:
               'Şagirdlərin dərhal qoşulması üçün birbaşa keçid və ya PIN-kod paylaşın.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const azContent: LandingContent = {
             description:
               'Bir neçə kliklə suallar, cavab variantları, illüstrasiyalar və ipucları əlavə edin və ya hazır dəstlərdən seçin.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const azContent: LandingContent = {
             description:
               'Şagirdlər mürəkkəb qeydiyyat olmadan telefon və ya noutbukdan sadə PIN-kodla dərhal qoşulurlar.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const azContent: LandingContent = {
       {
         title: 'Canlı turnirlər və analitika',
         description: 'Birbaşa sinifdə və ya onlayn maraqlı yarışlar təşkil edin!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Ağıllı lövhə alətləri',
@@ -271,10 +271,10 @@ export const azContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Məxfilik siyasəti', href: '#privacy' },
-      { label: 'İstifadə şərtləri', href: '#terms' },
       { label: 'Qiymət planları', href: '#pricing' },
       { label: 'Kömək və dəstək', href: '#help' },
+      { label: 'Məxfilik siyasəti', href: '#privacy' },
+      { label: 'İstifadə şərtləri', href: '#terms' },
     ],
   },
 };

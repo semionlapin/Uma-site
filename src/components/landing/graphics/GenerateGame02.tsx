@@ -146,86 +146,92 @@ export const GenerateGame02: React.FC<GenerateGame02Props> = ({
               </div>
 
               {/* BOTTOM: Schematic Text Prompt Area + Magic Wand Button */}
-              <div
-                className={cn(
-                  'w-[240px] h-[115px] p-2.5 rounded-[8px] flex flex-col justify-start relative transition-all duration-300 overflow-hidden border',
-                  animate
-                    ? 'generategame02-text-box'
-                    : 'bg-[#DCF652]/20 border-[#9EBF00]'
-                )}
-              >
-                {/* Generated Text Description */}
-                <p
+              <div className="relative w-[240px] h-[115px]">
+                <div
                   className={cn(
-                    'text-[8px] sm:text-[9px] font-body leading-relaxed text-[#576501] pr-7 transition-all duration-300',
-                    animate ? 'generategame02-text-pop' : 'opacity-100'
+                    'w-full h-full p-2.5 rounded-[8px] flex flex-col justify-start relative transition-all duration-300 overflow-hidden border',
+                    animate
+                      ? 'generategame02-text-box'
+                      : 'bg-[#DCF652]/20 border-[#9EBF00]'
                   )}
                 >
-                  Drag colorful spider webs to connect Italian words on the left with their correct English image translations on the right before time runs out.
-                </p>
+                  {/* Generated Text Description */}
+                  <p
+                    className={cn(
+                      'text-[8px] sm:text-[9px] font-body leading-relaxed text-[#576501] pr-7 transition-all duration-300',
+                      animate ? 'generategame02-text-pop' : 'opacity-100'
+                    )}
+                  >
+                    Drag colorful spider webs to connect Italian words on the left with their correct English image translations on the right before time runs out.
+                  </p>
 
-                {/* Magic Wand Action Button */}
-                <div
-                  className={cn(
-                    'absolute right-2 bottom-2 size-[29px] rounded-full bg-[#DCF652] border border-[#9EBF00] flex items-center justify-center shadow-xs cursor-pointer z-10',
-                    animate && 'generategame02-magic-btn'
-                  )}
-                >
-                  <Wand2 className="size-4 text-[#576501]" />
+                  {/* Magic Wand Action Button */}
+                  <div
+                    className={cn(
+                      'absolute right-2 bottom-2 size-[29px] rounded-full bg-[#DCF652] border border-[#9EBF00] flex items-center justify-center shadow-xs cursor-pointer z-10',
+                      animate && 'generategame02-magic-btn'
+                    )}
+                  >
+                    <Wand2 className="size-4 text-[#576501]" />
+                  </div>
+
+                  {/* Bottom Star Cluster (Sparkling around Wand Button) */}
+                  <div
+                    className={cn(
+                      'absolute right-7 bottom-7 pointer-events-none z-10',
+                      animate && 'generategame02-star-cluster-btn'
+                    )}
+                  >
+                    <SparkleStar size={20} fill="#9EBF00" />
+                  </div>
+                  <div
+                    className={cn(
+                      'absolute right-1 bottom-8 pointer-events-none z-10',
+                      animate && 'generategame02-star-cluster-btn-sub'
+                    )}
+                  >
+                    <SparkleStar size={12} fill="#576501" />
+                  </div>
+                  <div
+                    className={cn(
+                      'absolute right-8 bottom-1 pointer-events-none z-10',
+                      animate && 'generategame02-star-cluster-btn-low'
+                    )}
+                  >
+                    <SparkleStar size={14} fill="#9EBF00" />
+                  </div>
                 </div>
 
-                {/* Bottom Star Cluster (Sparkling around Wand Button) */}
+                {/* Animated Cursor Vector Pointer (Anchored directly to Magic Wand button center) */}
                 <div
-                  className={cn(
-                    'absolute right-7 bottom-7 pointer-events-none z-10',
-                    animate && 'generategame02-star-cluster-btn'
-                  )}
+                  className="absolute right-2 bottom-2 size-[29px] pointer-events-none z-20"
+                  aria-hidden="true"
                 >
-                  <SparkleStar size={20} fill="#9EBF00" />
-                </div>
-                <div
-                  className={cn(
-                    'absolute right-1 bottom-8 pointer-events-none z-10',
-                    animate && 'generategame02-star-cluster-btn-sub'
-                  )}
-                >
-                  <SparkleStar size={12} fill="#576501" />
-                </div>
-                <div
-                  className={cn(
-                    'absolute right-8 bottom-1 pointer-events-none z-10',
-                    animate && 'generategame02-star-cluster-btn-low'
-                  )}
-                >
-                  <SparkleStar size={14} fill="#9EBF00" />
+                  <div
+                    className={cn(
+                      'absolute top-1/2 left-1/2 -mt-0.5 -ml-0.5',
+                      animate && 'generategame02-cursor-path'
+                    )}
+                  >
+                    <svg
+                      width="24"
+                      height="22"
+                      viewBox="0 0 24 22"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      className="drop-shadow-xs"
+                    >
+                      <path
+                        d="M0.5 0.5L8.5 21.5L13 11L23 5.5L0.5 0.5Z"
+                        fill="#576501"
+                        stroke="white"
+                        strokeWidth="1.2"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                  </div>
                 </div>
               </div>
-            </div>
-
-            {/* Animated Cursor Vector Pointer */}
-            <div
-              className={cn(
-                'absolute top-[75px] left-[120px] pointer-events-none z-20',
-                animate && 'generategame02-cursor-path'
-              )}
-              aria-hidden="true"
-            >
-              <svg
-                width="24"
-                height="22"
-                viewBox="0 0 24 22"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                className="drop-shadow-xs"
-              >
-                <path
-                  d="M0.5 0.5L8.5 21.5L13 11L23 5.5L0.5 0.5Z"
-                  fill="#576501"
-                  stroke="white"
-                  strokeWidth="1.2"
-                  strokeLinejoin="round"
-                />
-              </svg>
             </div>
           </div>
         </div>
@@ -252,39 +258,39 @@ export const GenerateGame02: React.FC<GenerateGame02Props> = ({
         /* Cursor: 0-22% idle reading pause -> 22-36% glides to Magic Wand -> 36-42% clicks -> 46% glides aside -> holds steady */
         @keyframes kf_generategame02_cursor {
           0%, 22% {
-            /* Initial reading delay: motionless resting offset */
-            transform: translate(0px, 0px) scale(1);
+            /* Initial reading delay: motionless resting offset up-left on the canvas */
+            transform: translate(-180px, -120px) scale(1);
             opacity: 1;
           }
           36% {
-            /* Arrives directly over Magic Wand button */
-            transform: translate(242px, 158px) scale(1);
+            /* Arrives directly over Magic Wand button center */
+            transform: translate(0px, 0px) scale(1);
             animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
             opacity: 1;
           }
           39% {
             /* Click impact */
-            transform: translate(242px, 158px) scale(0.72);
+            transform: translate(0px, 0px) scale(0.72);
             animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
             opacity: 1;
           }
           42% {
             /* Release bounce */
-            transform: translate(242px, 158px) scale(1);
+            transform: translate(0px, 0px) scale(1);
             opacity: 1;
           }
           48% {
             /* Glides comfortably aside during content reveal */
-            transform: translate(255px, 175px) scale(1);
+            transform: translate(22px, 16px) scale(1);
             animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);
             opacity: 1;
           }
           92% {
-            transform: translate(255px, 175px) scale(1);
+            transform: translate(22px, 16px) scale(1);
             opacity: 1;
           }
           96%, 100% {
-            transform: translate(0px, 0px) scale(1);
+            transform: translate(-180px, -120px) scale(1);
             opacity: 0;
           }
         }

@@ -36,7 +36,7 @@ export interface FeatureTab {
   steps: FeatureStepItem[];
 }
 
-export type UspCardIconKey = 'activity' | 'presentation' | 'smile';
+export type UspCardIconKey = 'audioLines' | 'presentation' | 'smile';
 
 export interface UspCardItem {
   title: string;

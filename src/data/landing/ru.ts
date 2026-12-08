@@ -154,7 +154,7 @@ export const ruContent: LandingContent = {
       {
         title: 'Живые турниры и аналитика',
         description: 'Проводите захватывающие состязания прямо на уроке или онлайн!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Инструменты для электронной доски',
@@ -271,10 +271,10 @@ export const ruContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Конфиденциальность', href: '#privacy' },
-      { label: 'Условия использования', href: '#terms' },
       { label: 'Тарифные планы', href: '#pricing' },
       { label: 'Помощь', href: '#help' },
+      { label: 'Конфиденциальность', href: '#privacy' },
+      { label: 'Условия использования', href: '#terms' },
     ],
   },
 };

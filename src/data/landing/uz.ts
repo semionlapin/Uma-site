@@ -35,7 +35,7 @@ export const uzContent: LandingContent = {
             description:
               'Maktab fanlari, sinf darajalari va mavzular boʻyicha oʻyinlarni koʻrib chiqing.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const uzContent: LandingContent = {
             description:
               'Darsdan oldin mexanika va mazmunni tekshirish uchun tezkor koʻrishni ishga tushiring.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const uzContent: LandingContent = {
             description:
               'Oʻquvchilar darhol qoʻshilishi uchun toʻgʻridan-toʻgʻri havola yoki PIN-kodni ulashing.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const uzContent: LandingContent = {
             description:
               'Bir necha marta bosish bilan savollar, javob variantlari, rasmlar va maslahatlar qoʻshing yoki tayyor toʻplamlardan tanlang.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const uzContent: LandingContent = {
             description:
               'Oʻquvchilar murakkab roʻyxatdan oʻtishsiz telefon yoki noutbuk orqali oddiy PIN-kod bilan darhol qoʻshiladi.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const uzContent: LandingContent = {
       {
         title: 'Jonli turnirlar va tahlil',
         description: 'Sinfda yoki onlayn tarzda qiziqarli musobaqalar oʻtkazing!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Smart-doska vositalari',
@@ -271,10 +271,10 @@ export const uzContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Maxfiylik siyosati', href: '#privacy' },
-      { label: 'Foydalanish shartlari', href: '#terms' },
       { label: 'Tarif rejalari', href: '#pricing' },
       { label: 'Yordam va qoʻllab-quvvatlash', href: '#help' },
+      { label: 'Maxfiylik siyosati', href: '#privacy' },
+      { label: 'Foydalanish shartlari', href: '#terms' },
     ],
   },
 };

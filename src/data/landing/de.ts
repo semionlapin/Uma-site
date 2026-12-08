@@ -35,7 +35,7 @@ export const deContent: LandingContent = {
             description:
               'Durchsuche Spiele nach Schulfächern, Klassenstufen und Themen.',
             url: 'www.umaigra.com/catalog',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame01',
           },
           {
             step: '02',
@@ -43,7 +43,7 @@ export const deContent: LandingContent = {
             description:
               'Starte eine Sofortvorschau, um Spielmechanik und Inhalte vor dem Unterricht zu prüfen.',
             url: 'www.umaigra.com/preview',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame02',
           },
           {
             step: '03',
@@ -51,7 +51,7 @@ export const deContent: LandingContent = {
             description:
               'Teile einen direkten Link oder einen PIN-Code, damit Lernende sofort beitreten können.',
             url: 'www.umaigra.com/play',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'FindGame03',
           },
         ],
       },
@@ -74,7 +74,7 @@ export const deContent: LandingContent = {
             description:
               'Füge Fragen, Antwortmöglichkeiten, Illustrationen und Hinweise mit wenigen Klicks hinzu oder wähle fertige Sets.',
             url: 'www.umaigra.com/editor',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame02',
           },
           {
             step: '03',
@@ -82,7 +82,7 @@ export const deContent: LandingContent = {
             description:
               'Lernende treten sofort per Smartphone oder Laptop mit einem einfachen PIN-Code bei — ohne komplizierte Anmeldung.',
             url: 'www.umaigra.com/play/live',
-            graphicKey: 'CreateGame01',
+            graphicKey: 'CreateGame03',
           },
         ],
       },
@@ -154,7 +154,7 @@ export const deContent: LandingContent = {
       {
         title: 'Live-Turniere & Analysen',
         description: 'Veranstalte spannende Wettbewerbe direkt im Klassenzimmer oder online!',
-        iconKey: 'activity',
+        iconKey: 'audioLines',
       },
       {
         title: 'Smartboard-Werkzeuge',
@@ -271,10 +271,10 @@ export const deContent: LandingContent = {
   },
   footer: {
     links: [
-      { label: 'Datenschutz', href: '#privacy' },
-      { label: 'Nutzungsbedingungen', href: '#terms' },
       { label: 'Preispläne', href: '#pricing' },
       { label: 'Hilfe & Support', href: '#help' },
+      { label: 'Datenschutz', href: '#privacy' },
+      { label: 'Nutzungsbedingungen', href: '#terms' },
     ],
   },
 };
