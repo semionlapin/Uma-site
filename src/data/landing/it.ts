@@ -219,6 +219,30 @@ export const itContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Per le famiglie',
+      description:
+        'Niente noia né regole complicate. Scegli i giochi in base all’età, supera i livelli insieme a tuo figlio e divertiti durante il percorso.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Padre e figlia che giocano insieme a un gioco educativo sullo smartphone',
+      pills: [
+        {
+          title: 'Quiz dinamici',
+          description: 'Scelti in base all’età e agli interessi',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Inizio semplice',
+          description: 'I giochi coinvolgono subito su un nuovo tema',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'Al proprio ritmo',
+          description: 'Sessioni brevi in qualsiasi momento',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Domande frequenti',

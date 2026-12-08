@@ -219,6 +219,30 @@ export const enContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'For Families',
+      description:
+        'No boredom and no complicated rules. Pick games by age, play through levels together with your child, and enjoy learning side by side.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Father and daughter playing a learning game together on a phone',
+      pills: [
+        {
+          title: 'Lively Quizzes',
+          description: 'Matched to your child’s age and interests',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Easy Start',
+          description: 'Games spark curiosity in a new topic right away',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'At Your Own Pace',
+          description: 'Short play sessions whenever it suits you',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Frequently Asked Questions',

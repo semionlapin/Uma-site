@@ -14,6 +14,7 @@ export const featureContainerVariants = cva(
         accent1: 'bg-surface-accent-1 text-text-neutral',
         accent2: 'bg-surface-accent-2 text-text-neutral',
         neutral: 'bg-surface-neutral text-text-neutral border border-border-neutral-subtle shadow-xs',
+        neutralTertiary: 'bg-surface-neutral-tertiary text-text-neutral',
       },
     },
     defaultVariants: {

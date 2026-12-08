@@ -12,6 +12,9 @@ import {
   Presentation,
   Smile,
   Compass,
+  RollerCoaster,
+  Laugh,
+  Timer,
 } from 'lucide-react';
 import {
   HeaderMenu,
@@ -84,6 +87,9 @@ const audiencePillIcons: Record<
   gamepad: Gamepad2,
   star: Star,
   wand: Wand2,
+  rollerCoaster: RollerCoaster,
+  laugh: Laugh,
+  timer: Timer,
 };
 
 export const LandingPage: React.FC<LandingPageProps> = ({
@@ -306,6 +312,23 @@ export const LandingPage: React.FC<LandingPageProps> = ({
             image={{
               src: content.audience.students.imageSrc,
               alt: content.audience.students.imageAlt,
+            }}
+          />
+
+          {/* Family Card: Neutral Tertiary Canvas */}
+          <FeatureContainer
+            variant="neutralTertiary"
+            title={content.audience.families.title}
+            description={content.audience.families.description}
+            pills={content.audience.families.pills.map((pill) => ({
+              icon: audiencePillIcons[pill.iconKey],
+              title: pill.title,
+              description: pill.description,
+              tileVariant: 'brand',
+            }))}
+            image={{
+              src: content.audience.families.imageSrc,
+              alt: content.audience.families.imageAlt,
             }}
           />
         </div>

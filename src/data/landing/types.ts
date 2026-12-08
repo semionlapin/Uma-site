@@ -57,7 +57,10 @@ export type AudiencePillIconKey =
   | 'sprout'
   | 'gamepad'
   | 'star'
-  | 'wand';
+  | 'wand'
+  | 'rollerCoaster'
+  | 'laugh'
+  | 'timer';
 
 export interface AudiencePill {
   title: string;
@@ -78,6 +81,7 @@ export interface AudienceContent {
   titleSuffix: string;
   teachers: AudienceCard;
   students: AudienceCard;
+  families: AudienceCard;
 }
 
 export interface FaqItem {

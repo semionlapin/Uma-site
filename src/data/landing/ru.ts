@@ -219,6 +219,30 @@ export const ruContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Для семей',
+      description:
+        'Никакой скуки и сложных правил. Выбирайте игры по возрасту, проходите уровни вместе с ребёнком и получайте удовольствие от процесса.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Отец и дочь вместе играют в обучающую игру на смартфоне',
+      pills: [
+        {
+          title: 'Динамичные квизы',
+          description: 'Подбор по возрасту и интересам',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Простой старт',
+          description: 'Игры сразу вовлекают в новую тему',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'В своём темпе',
+          description: 'Короткие сессии в любое время',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Популярные вопросы',

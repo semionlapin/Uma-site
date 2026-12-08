@@ -219,6 +219,30 @@ export const tgContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Барои оилаҳо',
+      description:
+        'Бе дилгирӣ ва қоидаҳои душвор. Бозиҳоро мувофиқи синну сол интихоб кунед, марҳилаҳоро якҷо бо кӯдак гузаред ва аз раванд лаззат баред.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Падар ва духтар якҷо дар смартфон бозии омӯзишӣ бозӣ мекунанд',
+      pills: [
+        {
+          title: 'Викторинаҳои шавқовар',
+          description: 'Интихоб мувофиқи синну сол ва шавқу завқ',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Оғози осон',
+          description: 'Бозиҳо фавран ба мавзӯи нав ҷалб мекунанд',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'Бо суръати худ',
+          description: 'Машғулиятҳои кӯтоҳ дар дилхоҳ вақт',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Саволҳои маъмул',

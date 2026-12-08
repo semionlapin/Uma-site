@@ -219,6 +219,30 @@ export const deContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Für Familien',
+      description:
+        'Keine Langeweile und keine komplizierten Regeln. Wähle Spiele nach Alter aus, meistere Levels gemeinsam mit deinem Kind und habt Freude am Lernen.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Vater und Tochter spielen gemeinsam ein Lernspiel auf dem Smartphone',
+      pills: [
+        {
+          title: 'Lebendige Quizze',
+          description: 'Passend zu Alter und Interessen',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Einfacher Einstieg',
+          description: 'Spiele wecken sofort Neugier auf neue Themen',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'Im eigenen Tempo',
+          description: 'Kurze Spielrunden zu jeder Zeit',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Häufig gestellte Fragen',

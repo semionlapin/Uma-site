@@ -219,6 +219,30 @@ export const azContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Ailələr üçün',
+      description:
+        'Sıxıcılıq və mürəkkəb qaydalar olmadan. Yaşa uyğun oyunlar seçin, səviyyələri övladınızla birlikdə keçin və prosesdən zövq alın.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Ata və qızı smartfonda birlikdə öyrədici oyun oynayır',
+      pills: [
+        {
+          title: 'Dinamik viktorinalar',
+          description: 'Yaşa və maraqlara uyğun seçim',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Asan başlanğıc',
+          description: 'Oyunlar dərhal yeni mövzuya cəlb edir',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'Öz tempinizdə',
+          description: 'İstənilən vaxt qısa sessiyalar',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Tez-tez verilən suallar',

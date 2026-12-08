@@ -219,6 +219,30 @@ export const kkContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Отбасыларға',
+      description:
+        'Жалығу мен күрделі ережелер жоқ. Баланың жасына сай ойындарды таңдап, деңгейлерді бірге өтіңіз де, бірге уақыт өткізуден ләззат алыңыз.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Әкесі мен қызы смартфонда бірге оқу ойынын ойнап отыр',
+      pills: [
+        {
+          title: 'Серпінді квиздер',
+          description: 'Жасына және қызығушылығына сай іріктеу',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Оңай бастау',
+          description: 'Ойындар жаңа тақырыпқа бірден қызықтырады',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'Өз қарқыныңызда',
+          description: 'Кез келген уақытта қысқа сессиялар',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Жиі қойылатын сұрақтар',

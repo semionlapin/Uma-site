@@ -219,6 +219,30 @@ export const uzContent: LandingContent = {
         },
       ],
     },
+    families: {
+      title: 'Oilalar uchun',
+      description:
+        'Zerikish va murakkab qoidalarsiz. Yoshiga mos oʻyinlarni tanlang, bosqichlardan farzandingiz bilan birga oʻting va jarayondan zavq oling.',
+      imageSrc: '/images/sections/ForFamilies.webp',
+      imageAlt: 'Ota va qiz smartfonda birga oʻquv oʻyinini oʻynamoqda',
+      pills: [
+        {
+          title: 'Qiziqarli kvizlar',
+          description: 'Yosh va qiziqishlarga mos tanlov',
+          iconKey: 'rollerCoaster',
+        },
+        {
+          title: 'Oson boshlash',
+          description: 'Oʻyinlar yangi mavzuga darhol jalb qiladi',
+          iconKey: 'laugh',
+        },
+        {
+          title: 'Oʻz surʼatingizda',
+          description: 'Istalgan vaqtda qisqa mashgʻulotlar',
+          iconKey: 'timer',
+        },
+      ],
+    },
   },
   faq: {
     title: 'Koʻp beriladigan savollar',
