@@ -7,6 +7,7 @@
 - **Core Framework**: React 19, TypeScript
 - **Styling & Design System**: Tailwind CSS v4 / Vanilla CSS Tokens with `class-variance-authority` (CVA), `clsx`, `tailwind-merge`
 - **Build Tool**: Vite (bundling local assets, fonts, and icons with zero external CDN dependencies)
+- **Component Catalog & MCP**: Storybook 11 (`@storybook/react-vite`, `@storybook/addon-docs`, `@storybook/addon-a11y`, `@storybook/addon-mcp`)
 - **Animation Strategy**: Self-contained GPU-accelerated CSS keyframe animations, dynamic React key resets, and Intersection Observer viewport controls
 
 ---
@@ -50,3 +51,15 @@
 3. **Transparent AutoAdvancingFeatureList**: Maintain clean container transparency with no outer card wrappers, borders, or container shadows.
 4. **Container Alignment**: Maintain `w-full max-w-page mx-auto px-4 sm:px-6 lg:px-12` across all landing page sections for consistent vertical alignment with Header and Footer boundaries.
 5. **Tone of Voice**: Follow [`TONE_OF_VOICE.md`](file:///Users/semionlapin/Documents/Umaigra/UmaSite_2026/TONE_OF_VOICE.md) for all copywriting, UI microcopy, and multilingual dictionaries (clear, teacher-friendly copy, light on technical jargon, minimal em dashes).
+
+---
+
+## 📚 Storybook 11 & MCP Workflow
+
+For every change to how the UI looks (creating, changing, or deleting a DS component in `src/components/ui/`, story, style, theme, or design token), follow this workflow alongside Figma Code Connect:
+
+1. **Discover existing components (`component-docs`)**: Before editing or creating UI components, run `npx storybook skills component-docs --mcp` (or `npx storybook skills component-docs` when Storybook is offline) and query the Storybook MCP server (`http://localhost:6006/mcp`) to inspect existing props, variants, and usage examples.
+2. **Write & maintain stories (`write-stories`)**: Run `npx storybook skills write-stories --mcp` and keep co-located `*.stories.tsx` files in `src/components/ui/` up to date for every new or modified component/variant.
+3. **Run story & accessibility checks (`test-stories`)**: Run `npx storybook skills test-stories --mcp` to verify story rendering and `@storybook/addon-a11y` checks on changed stories.
+4. **Create UI reviews (`ui-review`)**: When asked to review or showcase components/states, run `npx storybook skills ui-review --mcp` and surface the Storybook review link for visual inspection alongside Figma.
+5. **Verification**: Ensure `npx tsc -b`, `npm run build`, and `npm run build-storybook` all pass cleanly.
